@@ -105,7 +105,19 @@ a:active {text-decoration: none;}
     color: rgb(81, 31, 81);
 }
 
+.ps-label {
+    margin-bottom: 0.6em;
+}
+
+.ps-item {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5em;
+    margin-bottom: 0.9em;
+}
+
 .ps-arrow {
+    flex: 0 0 auto;
     font-size: 1.2em;
     font-weight: bold;
 }

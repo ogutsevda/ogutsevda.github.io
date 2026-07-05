@@ -12,7 +12,7 @@
     <title>Sevda Öğüt</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css?v=15">
+    <link rel="stylesheet" href="styles.css?v=16">
     <link rel="icon" type="image/x-icon" href="images/greenS.png">
     <script src="https://kit.fontawesome.com/cdd5ebfbb8.js" crossorigin="anonymous"></script>
 </head>
@@ -46,20 +46,25 @@
             <p>
                 In my free time, I like to join <a href="https://www.epfl.ch/campus/associations/list/epic/">EPIC</a> events, play the <a href="https://youtu.be/W0OwLcnvDzA?si=zxP_VvUZEq-nHDk6">piano</a> 🎹, and travel 🗺!
             </p>
-            <p>
-                P.S. <br>
-                <span class="ps-arrow">→</span> If you're an EPFL student searching for a semester or thesis project, please check this
-                <a href="https://sti-zen.epfl.ch/projects">project page</a>.
-                <br><br>
-                <span class="ps-arrow">→</span> If you'd like a summer internship at EPFL, please refer to
+            <p class="ps-label">P.S.</p>
+            <div class="ps-item">
+                <span class="ps-arrow">→</span>
+                <span>If you're an EPFL student searching for a semester or thesis project, please check this
+                <a href="https://sti-zen.epfl.ch/projects">project page</a>.</span>
+            </div>
+            <div class="ps-item">
+                <span class="ps-arrow">→</span>
+                <span>If you'd like a summer internship at EPFL, please refer to
                 <a href="https://summer.epfl.ch/">Summer@EPFL</a> or the
-                <a href="https://eee.epfl.ch/program-at-a-glance/">E3 Program</a>.
-                <br><br>
-                <span class="ps-arrow">→</span> If you're interested in a PhD position, please check the
+                <a href="https://eee.epfl.ch/program-at-a-glance/">E3 Program</a>.</span>
+            </div>
+            <div class="ps-item">
+                <span class="ps-arrow">→</span>
+                <span>If you're interested in a PhD position, please check the
                 <a href="https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/">EDIC program</a>
                 or the glamorous
-                <a href="https://epic-guide.github.io/">EPIC Guide</a>.
-            </p>
+                <a href="https://epic-guide.github.io/">EPIC Guide</a>.</span>
+            </div>
         </div>
         <div class="intro-photo">
             <img src="images/sevda.jpeg" alt="Sevda Öğüt" class="main-img">
@@ -84,15 +89,15 @@
     <div class="news-list">
         <div class="news-entry">
             <div class="news-date">Jun 2026</div>
-            <div class="news-text">I started a research visit at the Lotfollahi Lab in Cambridge. Happy to chat! 🇬🇧</div>
+            <div class="news-text">I started a research visit at the <a href="https://lotfollahi.com/">Lotfollahi Lab</a> in Cambridge. Happy to chat! 🇬🇧</div>
         </div>
         <div class="news-entry">
             <div class="news-date">Jun 2026</div>
-            <div class="news-text">Our work "<a href="https://arxiv.org/pdf/2606.30020">DICE</a>" is out on arXiv.</div>
+            <div class="news-text">Our work "<a href="https://arxiv.org/pdf/2606.30020">DICE</a>", which introduces an uncertainty-aware framework for pathology foundation models, is out on arXiv.</div>
         </div>
         <div class="news-entry">
             <div class="news-date">Mar 2026</div>
-            <div class="news-text">Check the preprint of "<a href="https://arxiv.org/pdf/2603.00143">GrapHist</a>" on arXiv!</div>
+            <div class="news-text">Check the preprint of "<a href="https://arxiv.org/pdf/2603.00143">GrapHist</a>", a graph self-supervised learning approach for histopathology, on arXiv!</div>
         </div>
         <div class="news-entry">
             <div class="news-date">Jun 2025</div>
@@ -104,11 +109,15 @@
         </div>
             <div class="news-entry">
             <div class="news-date">Jul 2024</div>
-            <div class="news-text">I attended the OxML Health and Bio summer school.</div>
+            <div class="news-text">I participated in the OxML Health and Bio summer school.</div>
         </div>
         <div class="news-entry">
-            <div class="news-date">Sept 2023</div>
+            <div class="news-date">Sep 2023</div>
             <div class="news-text">I presented "<a href=https://dl.acm.org/doi/pdf/10.1145/3603269.3604881>MoMA</a>" for SIGCOMM in New York City! 🇺🇸</div>
+        </div>
+        <div class="news-entry">
+            <div class="news-date">Jul 2023</div>
+            <div class="news-text">Our <a href=https://openreview.net/pdf?id=OqbGu3hdQb>paper</a> on multi-armed bandits is accepted to TMLR!</div>
         </div>
     </div>
 </div>
@@ -152,7 +161,7 @@
             <strong class="pub-title">GrapHist: Graph Self-Supervised Learning for Histopathology</strong>
             <div class="pub-authors"><strong>Sevda Öğüt</strong>, Cédric Vincent-Cuaz, Natalia Dubljevic, Carlos Hurtado, Vaishnavi Subramanian, Pascal Frossard, Dorina Thanou</div>
             <div class="pub-venue">arXiv 2025</div>
-            <p>Instead of treating tissues as a grid of image tokens, we move toward a cell-centric representation with graphs, where nodes are detected nuclei and edges encode their spatial proximity. Our model learns structurally-aware embeddings through masked graph autoencoding and heterophilic GNNs, which generalize to downstream tasks across biological scales, from cell phenotyping to whole-slide survival analysis. We publicly release the full pipeline: code, model weights, and five new graph-based digital pathology datasets -- first of their kind 🚀</p>
+            <p>Instead of treating tissues as a grid of image tokens, we move toward a cell-centric representation with graphs, where nodes are detected nuclei and edges encode their spatial proximity. Our model learns structurally-aware embeddings through masked graph autoencoding and heterophilic GNNs, which generalize to downstream tasks across biological scales, from cell phenotyping to whole-slide survival analysis. We publicly release the full pipeline: code, model weights, and five new graph-based digital pathology datasets — first of their kind.</p>
             <div class="pub-links">
                 <a href="https://arxiv.org/pdf/2603.00143" class="pub-link">
                     <i class="fa-regular fa-file-lines fa-lg" style="color: #000000;"></i> Paper
