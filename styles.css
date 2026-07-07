@@ -51,11 +51,12 @@ a:active {text-decoration: none;}
     max-width: 1000px;
     margin: 0 auto;
     box-sizing: border-box;
-    padding: 60px 40px 20px;
+    /* Top padding clears the fixed nav (~60px) plus breathing room that
+       scales with the viewport and shrinks on small screens. */
+    padding: clamp(72px, 64px + 4vw, 92px) 40px 20px;
 }
 
 .name-header {
-    margin-top: 28px;
     margin-bottom: 20px;
 }
 
@@ -121,7 +122,9 @@ a:active {text-decoration: none;}
 
 @media only screen and (max-width: 767px) {
     .content-box {
-        padding: 100px 20px 20px;
+        /* Keep the adaptive top padding; only tighten the sides on mobile. */
+        padding-left: 20px;
+        padding-right: 20px;
     }
 
     .nav-inner {
