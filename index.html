@@ -12,7 +12,7 @@
     <title>Sevda Öğüt</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css?v=16">
+    <link rel="stylesheet" href="styles.css?v=17">
     <link rel="icon" type="image/x-icon" href="images/greenS.png">
     <script src="https://kit.fontawesome.com/cdd5ebfbb8.js" crossorigin="anonymous"></script>
 </head>
@@ -351,20 +351,56 @@ function toggleEasterEgg() {
     }
 }
 
-// Play GIFs only on hover: show a static poster by default, swap to the
-// animated GIF (from frame 1) while hovered, then restore the poster.
-document.querySelectorAll('img.hover-gif').forEach(function(img) {
+// Play GIFs on hover: show a static poster by default, and swap to the
+// animated GIF (from frame 1) while the whole publication box is hovered,
+// then restore the poster when the pointer leaves the box.
+document.querySelectorAll('.pub-entry').forEach(function(entry) {
+    var img = entry.querySelector('img.hover-gif');
+    if (!img) return;
     var poster = img.getAttribute('src');
     var gif = img.getAttribute('data-gif');
     // Preload the GIF so it plays instantly (from frame 1) on first hover.
     new Image().src = gif;
-    img.addEventListener('mouseenter', function() {
+    entry.addEventListener('mouseenter', function() {
         img.src = gif;
     });
-    img.addEventListener('mouseleave', function() {
+    entry.addEventListener('mouseleave', function() {
         img.src = poster;
     });
 });
+
+// Smooth "slide" scrolling for the in-page nav links, with an offset for
+// the fixed top nav. A custom easing animation keeps the slide consistent
+// across browsers (CSS scroll-behavior silently jumps in some of them).
+(function() {
+    var navOffset = 70;
+    function slideTo(targetY, duration) {
+        var startY = window.pageYOffset;
+        var distance = targetY - startY;
+        var startTime = null;
+        function step(now) {
+            if (startTime === null) startTime = now;
+            var elapsed = now - startTime;
+            var progress = Math.min(elapsed / duration, 1);
+            // easeInOutCubic
+            var eased = progress < 0.5
+                ? 4 * progress * progress * progress
+                : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+            window.scrollTo(0, startY + distance * eased);
+            if (elapsed < duration) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+    }
+    document.querySelectorAll('.top-nav a[href^="#"]').forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            var target = document.getElementById(link.getAttribute('href').slice(1));
+            if (!target) return;
+            e.preventDefault();
+            var targetY = target.getBoundingClientRect().top + window.pageYOffset - navOffset;
+            slideTo(Math.max(targetY, 0), 700);
+        });
+    });
+})();
 </script>
 
 </body>
