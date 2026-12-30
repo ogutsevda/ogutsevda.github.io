@@ -68,6 +68,11 @@ a:active {text-decoration: none;}
     margin: 4px 0 0;
 }
 
+.affiliation-icon {
+    height: 0.85em;
+    vertical-align: -0.05em;
+}
+
 .intro-row {
     display: flex;
     flex-direction: row;
