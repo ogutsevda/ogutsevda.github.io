@@ -432,6 +432,34 @@ header img {
     }
 }
 
+/* Hover note on the name in the intro */
+.name-tip {
+    position: relative;
+    cursor: help;
+}
+
+.name-tip::after {
+    content: attr(data-tip);
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 6px);
+    transform: translateX(-50%);
+    white-space: nowrap;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background-color: rgb(81, 31, 81);
+    color: white;
+    font-size: 0.85em;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+    z-index: 10;
+}
+
+.name-tip:hover::after {
+    opacity: 1;
+}
+
 /* Easter egg */
 .easter-trigger-wrapper {
     text-align: center;
