@@ -102,7 +102,7 @@
         </div>
         <div class="news-entry">
             <div class="news-date">Nov 2026</div>
-            <div class="news-text">I started as a research intern at Microsoft in Nairobi. Really looking forward to it! 🇰🇪</div>
+            <div class="news-text">I started as a research intern at the <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/">Microsoft AI for Good Lab</a> in Nairobi. Really looking forward to it! 🇰🇪</div>
         </div>
         <div class="news-entry">
             <div class="news-date">Oct 2026</div>
@@ -150,7 +150,104 @@
 <div id="research" class="pubs-section">
     <h2 class="section-title">Research</h2>
 
-    <h3 class="pub-subsection">Preprints</h3>
+    <div class="pub-entry">
+        <div class="pub-img-box">
+            <img src="images/cellbridge_poster.png" data-gif="images/cellbridge.gif" alt="CellBridge" class="hover-gif">
+        </div>
+        <div class="pub-content">
+            <strong class="pub-title">Fine-Grained and Reliable Cell Classification from Pathology Images</strong>
+            <div class="pub-authors"><strong>Sevda Öğüt</strong>, Arpit Merchant, Amirhossein Vahidi, Dabin Jeong, Sebastian Birk, Adam Boxall, Adib Miraki Feriz, Marta Rosa Sallese, Yinshui Chang, Pascal Frossard, Dorina Thanou, Mo Lotfollahi</div>
+            <div class="pub-venue">ICLR 2027</div>
+            <p>This paper introduces CellBridge, a multi-modal contrastive learning framework pretrained on 16M cells with paired H&amp;E and spatial transcriptomics profiles, which transfers molecular information into morphological representations so that fine-grained cell types can be predicted from H&amp;E alone. Its Cell-Ontology-Fallback module assigns leaf-level labels when morphology is sufficient and falls back to broader ancestor categories otherwise. CellBridge outperforms leading pathology foundation models by up to 16 points in macro F1, with the largest gains on the most fine-grained label spaces.</p>
+            <div class="pub-links">
+                <a href="https://www.biorxiv.org/content/10.64898/2026.10.20.760347v1.full.pdf" class="pub-link">
+                    <i class="fa-regular fa-file-lines fa-lg" style="color: #000000;"></i> Paper
+                </a>
+                <div class="separator-line"></div>
+                <a href="https://github.com/Lotfollahi-lab/cellbridge" class="pub-link">
+                    <i class="fa-solid fa-code fa-lg" style="color: #000000;"></i> Code
+                </a>
+                <div class="separator-line"></div>
+                <a href="https://huggingface.co/ogutsevda/cellbridge" class="pub-link">
+                    <i class="fa-solid fa-brain" style="color: #000000;"></i> Model
+                </a>
+                <div class="separator-line"></div>
+                <a href="files/cellbridge.mp4" class="pub-link">
+                    <i class="fa-solid fa-video" style="color: #000000;"></i> Video
+                </a>
+                <div class="separator-line"></div>
+                <a href="citations/citation-cellbridge.html" class="pub-link">
+                    <i class="fa-solid fa-quote-right" style="color: #000000;"></i> Cite
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pub-entry">
+        <div class="pub-img-box">
+            <img src="images/sigmma.png" alt="SIGMMA">
+        </div>
+        <div class="pub-content">
+            <strong class="pub-title">Multiscale Histopathology Informed by Spatial Transcriptomics Enables Virtual Patient and Tissue Phenotyping</strong>
+            <div class="pub-authors">Dabin Jeong, Carlo Leonardi, Marta Rosa Sallese, …, <strong>Sevda Öğüt</strong>, …, Mo Lotfollahi</div>
+            <div class="pub-venue">bioRxiv 2026</div>
+            <p>This work presents SIGMMA, which aligns histology with single-cell spatial transcriptomics at three nested scales: cellular neighborhoods, multicellular niches, and tissue architecture. Trained on a paired corpus of 141M cells across 17 tissue types, it improves cross-modal retrieval and histology-based prediction of gene expression and niches over existing methods, enabling virtual patient and tissue phenotyping from routine H&amp;E slides.</p>
+            <div class="pub-links">
+                <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774243v1.full.pdf" class="pub-link">
+                    <i class="fa-regular fa-file-lines fa-lg" style="color: #000000;"></i> Paper
+                </a>
+                <div class="separator-line"></div>
+                <a href="https://github.com/Lotfollahi-lab/SIGMMA" class="pub-link">
+                    <i class="fa-solid fa-code fa-lg" style="color: #000000;"></i> Code
+                </a>
+                <div class="separator-line"></div>
+                <a href="https://huggingface.co/lotfollahi-lab/SIGMMA-141M" class="pub-link">
+                    <i class="fa-solid fa-brain" style="color: #000000;"></i> Model
+                </a>
+                <div class="separator-line"></div>
+                <a href="https://sigmma.readthedocs.io/" class="pub-link">
+                    <i class="fa-solid fa-book" style="color: #000000;"></i> Docs
+                </a>
+                <div class="separator-line"></div>
+                <a href="citations/citation-sigmma.html" class="pub-link">
+                    <i class="fa-solid fa-quote-right" style="color: #000000;"></i> Cite
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pub-entry">
+        <div class="pub-img-box">
+            <img src="images/terra.png" alt="TERRA">
+        </div>
+        <div class="pub-content">
+            <strong class="pub-title">Multi-scale Modeling of Human Tissues from Spatial Transcriptomics with TERRA</strong>
+            <div class="pub-authors">Sebastian Birk, Mohammad Vali Sanian, Amirhossein Vahidi, …, <strong>Sevda Öğüt</strong>, …, Mo Lotfollahi</div>
+            <div class="pub-venue">bioRxiv 2026</div>
+            <p>TERRA is a foundation model pretrained on 112 million human spatial transcriptomics cells. It produces cell-, gene-, and neighborhood-level embeddings and supports in silico perturbation on unseen tissues without retraining, revealing biology across scales, from previously uncharacterized cell states to cross-tissue cellular niches.</p>
+            <div class="pub-links">
+                <a href="https://www.biorxiv.org/content/10.64898/2026.07.29.741565v1.full.pdf" class="pub-link">
+                    <i class="fa-regular fa-file-lines fa-lg" style="color: #000000;"></i> Paper
+                </a>
+                <div class="separator-line"></div>
+                <a href="https://github.com/Lotfollahi-lab/terra" class="pub-link">
+                    <i class="fa-solid fa-code fa-lg" style="color: #000000;"></i> Code
+                </a>
+                <div class="separator-line"></div>
+                <a href="https://huggingface.co/lotfollahi-lab/TERRA-112M" class="pub-link">
+                    <i class="fa-solid fa-brain" style="color: #000000;"></i> Model
+                </a>
+                <div class="separator-line"></div>
+                <a href="https://terra-st.readthedocs.io/" class="pub-link">
+                    <i class="fa-solid fa-book" style="color: #000000;"></i> Docs
+                </a>
+                <div class="separator-line"></div>
+                <a href="citations/citation-terra.html" class="pub-link">
+                    <i class="fa-solid fa-quote-right" style="color: #000000;"></i> Cite
+                </a>
+            </div>
+        </div>
+    </div>
 
     <div class="pub-entry">
         <div class="pub-img-box">
@@ -160,15 +257,11 @@
             <strong class="pub-title">Uncertainty Estimation in Pathology Foundation Models via Deep Mutual Learning</strong>
             <div class="pub-authors">Aurel Tchokponhoue*, <strong>Sevda Öğüt*</strong>, Ali Idri, Dorina Thanou, Pascal Frossard
             </div>
-            <div class="pub-venue">arXiv 2025</div>
+            <div class="pub-venue">arXiv 2026</div>
             <p>This paper proposes DICE, a plug-and-play framework that ensembles frozen pathology foundation models and models their disagreement as a proxy for uncertainty estimation. It provides reliable confidence estimates that flag failure-prone cases under in- and out-of-distribution settings, while matching or outperforming state-of-the-art baselines in classification, calibration, and localization.</p>
             <div class="pub-links">
                 <a href="https://arxiv.org/pdf/2606.30020" class="pub-link">
                     <i class="fa-regular fa-file-lines fa-lg" style="color: #000000;"></i> Paper
-                </a>
-                <div class="separator-line"></div>
-                <a href="https://github.com/TCHOKPONHOUEAurelDavy/FMDML" class="pub-link">
-                    <i class="fa-solid fa-code fa-lg" style="color: #000000;"></i> Code
                 </a>
                 <div class="separator-line"></div>
                 <a href="citations/citation-dice.html" class="pub-link">
@@ -183,9 +276,9 @@
             <img src="images/graphist_poster.png" data-gif="images/graphist.gif" alt="GrapHist" class="hover-gif">
         </div>
         <div class="pub-content">
-            <strong class="pub-title">GrapHist: Graph Self-Supervised Learning for Histopathology</strong>
-            <div class="pub-authors"><strong>Sevda Öğüt</strong>, Cédric Vincent-Cuaz, Natalia Dubljevic, Carlos Hurtado, Vaishnavi Subramanian, Pascal Frossard, Dorina Thanou</div>
-            <div class="pub-venue">arXiv 2025</div>
+            <strong class="pub-title">GrapHist: Graph Self-Supervision for Histopathology</strong>
+            <div class="pub-authors"><strong>Sevda Öğüt</strong>, Cédric Vincent-Cuaz, Tomas Gadea Alcaide, Mahbod Tajdini, Carlos Hurtado Comin, Natalia Dubljevic, Vaishnavi Subramanian, Pascal Frossard, Dorina Thanou</div>
+            <div class="pub-venue">arXiv 2026</div>
             <p>Instead of treating tissues as a grid of image tokens, we move toward a cell-centric representation with graphs, where nodes are detected nuclei and edges encode their spatial proximity. Our model learns structurally-aware embeddings through masked graph autoencoding and heterophilic GNNs, which generalize to downstream tasks across biological scales, from cell phenotyping to whole-slide survival analysis. We publicly release the full pipeline: code, model weights, and five new graph-based digital pathology datasets — first of their kind.</p>
             <div class="pub-links">
                 <a href="https://arxiv.org/pdf/2603.00143" class="pub-link">
@@ -210,8 +303,6 @@
             </div>
         </div>
     </div>
-
-    <h3 class="pub-subsection">Publications</h3>
 
     <div class="pub-entry">
         <div class="pub-img-box">

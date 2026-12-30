@@ -347,12 +347,6 @@ header img {
     margin-bottom: 30px;
 }
 
-.pub-subsection {
-    color: rgb(81, 31, 81);
-    font-size: 1.3em;
-    margin: 36px 0 20px;
-}
-
 .pub-entry {
     display: flex;
     gap: 20px;
